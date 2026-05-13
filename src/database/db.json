@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 15",
+    "price": 999,
+    "sold": 120,
+    "description": "Latest Apple smartphone with A16 Bionic chip, improved camera system, and Dynamic Island display."
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S23",
+    "price": 850,
+    "sold": 95,
+    "description": "Flagship Samsung phone with Snapdragon 8 Gen 2 processor and pro-grade camera performance."
+  },
+  {
+    "id": 3,
+    "name": "Nike Air Max 270",
+    "price": 150,
+    "sold": 300,
+    "description": "Comfortable running shoes with large Air unit for cushioning and modern sporty design."
+  },
+  {
+    "id": 4,
+    "name": "Apple iPhone 15",
+    "price": 999,
+    "sold": 120,
+    "description": "Latest Ap0ple smartphone with A16 Bionic chip, improved camera system, and Dynamic Island display."
+  },
+  {
+    "id": 6,
+    "name": "Apple Watch Series 9",
+    "price": 429,
+    "sold": 180,
+    "description": "Smartwatch with advanced health tracking, fitness features, and seamless iPhone integration."
+  },
+  {
+    "id": 7,
+    "name": "Adidas Ultraboost 22",
+    "price": 180,
+    "sold": 250,
+    "description": "High-performance running shoes with responsive Boost cushioning and breathable upper."
+  },
+  {
+    "id": 8,
+    "name": "Canon EOS R10 Camera",
+    "price": 980,
+    "sold": 60,
+    "description": "Mirrorless camera with fast autofocus, 4K video recording, and lightweight body."
+  },
+  {
+    "id": 9,
+    "name": "Xiaomi Mi Band 8",
+    "price": 50,
+    "sold": 500,
+    "description": "Affordable fitness tracker with heart rate monitoring, sleep tracking, and long battery life."
+  },
+  {
+    "id": 10,
+    "name": "Logitech MX Master 3S Mouse",
+    "price": 120,
+    "sold": 340,
+    "description": "Advanced wireless mouse designed for productivity with ultra-precise scrolling and ergonomic design."
+  },
+  {
+    "id": 1778631833718,
+    "name": "Product Test",
+    "description": "Product description",
+    "price": 5000
+  },
+  {
+    "id": 1778631908759,
+    "name": "Product Test",
+    "description": "Product description",
+    "price": 5006
+  },
+  {
+    "id": 1778632030139,
+    "name": "Product Test",
+    "description": "Product description",
+    "price": 5006
+  },
+  {
+    "id": 1778632032995,
+    "name": "Product Test",
+    "description": "Product description",
+    "price": 5006
+  },
+  {
+    "id": 1778632042499,
+    "name": "Product Test",
+    "description": "Product description",
+    "price": 5006
+  },
+  {
+    "id": 1778632277801,
+    "name": "Product Test",
+    "description": "Product description",
+    "price": 5006
+  },
+  {
+    "id": 1778638579919,
+    "name": "tecno ",
+    "price": 17000,
+    "sold": 95,
+    "description": "Flagship Samsung phone with Snapdragon 8 Gen 2 processor and pro-grade camera performance."
+  }
+]
