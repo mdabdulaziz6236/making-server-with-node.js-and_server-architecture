@@ -7,13 +7,6 @@
     "description": "Latest Apple smartphone with A16 Bionic chip, improved camera system, and Dynamic Island display."
   },
   {
-    "id": 2,
-    "name": "Samsung Galaxy S23",
-    "price": 850,
-    "sold": 95,
-    "description": "Flagship Samsung phone with Snapdragon 8 Gen 2 processor and pro-grade camera performance."
-  },
-  {
     "id": 3,
     "name": "Nike Air Max 270",
     "price": 150,
